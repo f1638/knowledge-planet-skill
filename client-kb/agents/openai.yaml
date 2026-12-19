@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识星球"
+  short_description: "直接建立私有知识库，用对话记录、自动打标签、追踪行动和复盘"
+  default_prompt: "用 $client-kb 启动知识星球，在我的账号创建仅我可见的站点，并自动同步我明确要求记入知识星球的内容。"

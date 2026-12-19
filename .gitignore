@@ -1,0 +1,8 @@
+.DS_Store
+.kb/
+知识笔记/
+kb-site/
+.openai/
+.env
+.env.*
+node_modules/
